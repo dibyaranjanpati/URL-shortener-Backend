@@ -1,5 +1,6 @@
 import { pgTable, uuid, varchar, text, timestamp } from "drizzle-orm/pg-core";
 
+// this schema desing for the uaers
 export const userTable = pgTable("users", {
   id: uuid().primaryKey().defaultRandom(),
 

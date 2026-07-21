@@ -8,7 +8,8 @@ import { getUserByEmail, storeUserInDb } from "../services/user.service.js";
 import { createUserToken } from "../utils/token.js";
 
 export const router = express.Router();
-// user signup
+
+// ---------user signup---------------------------------------------------------
 router.post("/signup", async (req, res) => {
   // velidate the body data by zod schema
   const validationResult = await signUpPostReguestBodySchema.safeParseAsync(
@@ -45,7 +46,9 @@ router.post("/signup", async (req, res) => {
   console.log(user);
   return res.status(201).json({ data: { userId: user.id } });
 });
-// user login
+
+// --user login---------------------------------------------------------------
+
 router.post("/login", async (req, res) => {
   const validationResult = await loginPostReguestBodySchema.safeParseAsync(
     req.body,

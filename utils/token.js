@@ -3,6 +3,7 @@ import { userTokenSchema } from "../validation/token.velidation.js";
 
 const JWT_SECRET = process.env.JWT_SECRET;
 
+// create user token with jwt sign
 export async function createUserToken(payload) {
   const validationResult = await userTokenSchema.safeParseAsync(payload);
 
@@ -15,6 +16,7 @@ export async function createUserToken(payload) {
   return token;
 }
 
+// velidate the user token with jwt verify
 export function validUserToken(token) {
   try {
     const payload = jwt.verify(token, JWT_SECRET);

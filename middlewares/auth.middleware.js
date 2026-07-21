@@ -6,6 +6,7 @@
 
 import { validUserToken } from "../utils/token.js";
 
+// this is the middleware define for the user must have the token to acees the data with the right authority
 export function authenticationMiddleware(req, res, next) {
   const authHeader = req.headers["authorization"];
 
@@ -30,6 +31,7 @@ export function authenticationMiddleware(req, res, next) {
  * @param {import {"express"}.NextFunction} next
  */
 
+// this middleware defile for check the user must have to log in to acess and use the data
 export function ensureAuthenticated(req, res, next) {
   if (!req.user || !req.user.id) {
     return res

@@ -1,5 +1,6 @@
 import { randomBytes, createHmac } from "crypto";
 
+// hashed the password with the solt
 export function hashPasswordWithSalt(password, userSalt = undefined) {
   const salt = userSalt ?? randomBytes(256).toString("hex");
   const hashedPassword = createHmac("sha256", salt)

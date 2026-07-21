@@ -1,0 +1,33 @@
+1.npm init for create te node file with packege.json file 
+    instal all the dependency with the typos with npm or anythings else 
+2.create index.js for thr main file and define express router with the express app and local host app listener 
+3.Configuring PostgreSQL with Docker for Local Development Environment
+    run the docker compose file with "docker compose up" to start the docker compose file 
+
+4.Installing and Setting Up Drizzle ORM for Database
+
+5.Designing and Implementing the User Schema using Drizzle ORM
+
+6.Creating a Secure Signup Route
+
+7.Adding Zod for Validating Incoming User Signup and Login Data
+
+8.Refactoring: Moving User Logic and Validation to Separate Service Modules
+
+9.Building a Login Route with JWT Authentication and Token Response
+
+10.Refactoring: Extracting JWT Sign and Verify Logic into Utility Functions
+ 
+11.Creating Authentication Middleware to Extract and Validate Current User
+
+12.Handling Shorten URL Requests via POST and Generating Unique Shortcodes
+
+13.Creating a Schema for Shortened URLs Using Drizzle ORM
+
+14.Refactoring: Extracting URL Creation Logic
+
+15.Implementing Redirection Logic from Short URL
+
+16.Fetching All Shortened URLs by the Logged-In
+
+17.Deleting URL with Ownership and Authorization

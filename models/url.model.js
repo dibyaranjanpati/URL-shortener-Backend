@@ -1,6 +1,7 @@
 import { pgTable, uuid, varchar, text, timestamp } from "drizzle-orm/pg-core";
 import { userTable } from "./user.model.js";
 
+// this schema desing for the url
 export const urlsTable = pgTable("urls", {
   id: uuid().primaryKey().defaultRandom(),
 

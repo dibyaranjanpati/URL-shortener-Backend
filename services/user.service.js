@@ -11,7 +11,7 @@ export async function getUserByEmail(email) {
       lastName: userTable.lastName,
       email: userTable.email,
       salt: userTable.salt,
-      password : userTable.password
+      password: userTable.password,
     })
     .from(userTable)
     .where(eq(userTable.email, email));
@@ -19,6 +19,7 @@ export async function getUserByEmail(email) {
   return existingUser;
 }
 
+// storeing the user in the db
 export async function storeUserInDb({
   firstName,
   lastName,

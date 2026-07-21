@@ -40,7 +40,7 @@ router.post("/shorten", ensureAuthenticated, async function (req, res) {
   });
 });
 
-// to get all code from a perticular user
+// to get all code from a perticular user with the authenticate middleware
 router.get("/codes", ensureAuthenticated, async function (req, res) {
   const code = await db
     .select()
@@ -49,7 +49,7 @@ router.get("/codes", ensureAuthenticated, async function (req, res) {
 
   return res.json({ code });
 });
-// delete a shortcode
+// delete a shortcode with the authenticate middleware
 router.delete("/:id", ensureAuthenticated, async function (req, res) {
   const id = req.params.id;
 
